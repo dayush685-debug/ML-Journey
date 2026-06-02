@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Final Results</title>
+</head>
+<body>
+
+<h1>Final Results</h1>
+
+{% for key, value in results.items() %}
+    <p><strong>{{ key }}:</strong> {{ value }}</p>
+{% endfor %}
+
+</body>
+</html>

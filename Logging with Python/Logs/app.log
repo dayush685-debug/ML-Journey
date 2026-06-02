@@ -1,0 +1,38 @@
+2026-01-05 20:06:30-module1-DEBUG-This is debug message for module1
+2026-01-05 20:06:30-module1-WARNING-This is warning message for module 2
+2026-01-05 20:06:30-module1-ERROR-This is an error message
+2026-01-05 20:06:44-module1-DEBUG-This is debug message for module1
+2026-01-05 20:06:44-module1-WARNING-This is warning message for module 2
+2026-01-05 20:06:44-module1-ERROR-This is an error message
+2026-01-05 20:07:21-module1-DEBUG-This is debug message for module1
+2026-01-05 20:07:21-module2-WARNING-This is warning message for module 2
+2026-01-05 20:07:21-module2-ERROR-This is an error message
+2026-01-05 20:15:39-root-DEBUG-This is a debug messages
+2026-01-05 20:15:39-root-INFO-This is an info message
+2026-01-05 20:15:39-root-WARNING-This is an warning message
+2026-01-05 20:15:39-root-ERROR-This is an error message
+2026-01-05 20:15:39-root-CRITICAL-This is a critical message
+2026-01-05 20:16:44-root-DEBUG-This is a debug messages
+2026-01-05 20:16:44-root-INFO-This is an info message
+2026-01-05 20:16:44-root-WARNING-This is an warning message
+2026-01-05 20:16:44-root-ERROR-This is an error message
+2026-01-05 20:16:44-root-CRITICAL-This is a critical message
+2026-01-05 20:16:48-module1-DEBUG-This is debug message for module1
+2026-01-05 20:16:48-module2-WARNING-This is warning message for module 2
+2026-01-05 20:16:48-module2-ERROR-This is an error message
+2026-01-05 20:16:59-root-DEBUG-This is a debug messages
+2026-01-05 20:16:59-root-INFO-This is an info message
+2026-01-05 20:16:59-root-WARNING-This is an warning message
+2026-01-05 20:16:59-root-ERROR-This is an error message
+2026-01-05 20:16:59-root-CRITICAL-This is a critical message
+2026-01-05 20:17:04-module1-DEBUG-This is debug message for module1
+2026-01-05 20:17:04-module2-WARNING-This is warning message for module 2
+2026-01-05 20:17:04-module2-ERROR-This is an error message
+2026-01-05 20:18:16-root-DEBUG-This is a debug messages
+2026-01-05 20:18:16-root-INFO-This is an info message
+2026-01-05 20:18:16-root-WARNING-This is an warning message
+2026-01-05 20:18:16-root-ERROR-This is an error message
+2026-01-05 20:18:16-root-CRITICAL-This is a critical message
+2026-01-05 20:18:24-module1-DEBUG-This is debug message for module1
+2026-01-05 20:18:24-module2-WARNING-This is warning message for module 2
+2026-01-05 20:18:24-module2-ERROR-This is an error message
